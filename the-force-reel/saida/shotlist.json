@@ -1,0 +1,83 @@
+{
+  "project": "The Force - Reel de relançamento (45s, 9:16) - estética minimalista premium",
+  "shots": [
+    {
+      "id": 1,
+      "label": "01-mao-led-pedra",
+      "duration": 3,
+      "force": "abertura",
+      "onscreen": "THE REAL IS THE NEW RARE",
+      "still_prompt": "Extreme macro of a human hand, fingertips resting on a seamless ultra-high-resolution LED panel framed in a thin brushed stainless steel bezel, set flush into a monolithic slab of raw grey stone; a crisp cool-white light glows beneath the fingertips with fine pixel detail, subtle reflections on the polished steel, fine skin texture. Vertical 9:16, shallow focus on the fingertips, calm dark tones, high contrast",
+      "motion_prompt": "Slow dolly-in toward the fingertips as the cool-white light intensifies and pulses once. Camera: gentle push-in, otherwise locked. Preserve the hand, panel and stone. Sound: low sub bass and a soft click.",
+      "still_url": "https://v3b.fal.media/files/b/0a9e7215/70Xw7QAlSg4uZPkuOMvX0_29766225e7cb486a9dca844dd7f92042.png",
+      "still_file": "stills/01-mao-led-pedra/v3.png"
+    },
+    {
+      "id": 2,
+      "label": "02-laser-sala",
+      "duration": 6,
+      "force": "nasce",
+      "onscreen": "In a world of infinite copies...",
+      "still_prompt": "A human hand slowly withdrawing from a glowing surface as a single thin clean white laser line spreads across a large minimalist immersive room of raw grey stone and polished concrete; the first human silhouettes enter softly at the edges, soft volumetric haze, generous architectural space. Off-white and grey palette. Wide vertical 9:16, gentle depth",
+      "motion_prompt": "The hand withdraws, the white laser line spreads across the room, silhouettes step forward. Camera: slow pull-back. Preserve the room and figures. Sound: airy drone rising.",
+      "still_url": "https://v3b.fal.media/files/b/0a9e7216/sG2UXzKdjcRg-TfSEHL8q_2681401ace364405abb47062c4e49630.png",
+      "still_file": "stills/02-laser-sala/v2.png"
+    },
+    {
+      "id": 3,
+      "label": "03-hall-led-acende",
+      "duration": 7,
+      "force": "ACENDE",
+      "onscreen": "...presence is the medium.",
+      "still_prompt": "A group of people standing inside a vast minimalist immersive hall; floor-to-ceiling ultra-high-resolution LED walls framed in brushed stainless steel awaken with soft white light washing across raw stone surfaces and polished concrete floor; calm collective awe, architectural grandeur, refined and designed, not a party. Off-white and grey. Vertical 9:16, immersive depth",
+      "motion_prompt": "The LED walls awaken, light sweeps across the stone, people look up in awe. Camera: slow upward rise. Sound: a swelling chord, soft beat.",
+      "still_url": "https://v3b.fal.media/files/b/0a9e7218/CVlWp2IbbcI-xuIQHUICR_69421995055d4d5a9dd04e74865fefc1.png",
+      "still_file": "stills/03-hall-led-acende/v3.png"
+    },
+    {
+      "id": 4,
+      "label": "04-stone-room-acalma",
+      "duration": 8,
+      "force": "ACALMA",
+      "onscreen": "THE FORCE THAT CALMS",
+      "still_prompt": "A single person standing alone in a serene minimalist stone room; one thin white laser line and soft diffused light, faint mist drifting low over polished concrete and raw grey stone walls; deep calm, generous negative space around the lone figure. Off-white and warm grey palette. Quiet contemplative vertical 9:16",
+      "motion_prompt": "The person breathes slowly, mist drifts low, the laser line hums softly. Camera: very slow drift, almost locked, calm. Preserve the figure and room. Sound: soft pad, a single exhale.",
+      "still_url": "https://v3b.fal.media/files/b/0a9e721a/ulRF_dfWCw5SstHICcRCJ_d4e114d2911844b0abc03d9e83c1f57d.png",
+      "still_file": "stills/04-stone-room-acalma/v2.png"
+    },
+    {
+      "id": 5,
+      "label": "05-led-conecta",
+      "duration": 8,
+      "force": "CONECTA",
+      "onscreen": "THE FORCE THAT CONNECTS",
+      "still_prompt": "Several strangers reaching to touch the same large ultra-high-resolution LED surface framed in a brushed stainless steel bezel; thin white light lines arc between their hands, visually connecting them; minimalist dark-grey stone space, reflective polished concrete floor mirroring the glow. Vertical 9:16, symmetrical depth, chic and immersive",
+      "motion_prompt": "White light lines pulse and travel between the hands as more connections form. Camera: slow lateral track. Preserve the people and light lines. Sound: warm swelling chord.",
+      "still_url": "https://v3b.fal.media/files/b/0a9e721d/7t_5Pnu3zUnaBnDUYC_Ku_c3469fa83cff4653bd3a6b90bd828388.png",
+      "still_file": "stills/05-led-conecta/v2.png"
+    },
+    {
+      "id": 6,
+      "label": "06-atelier-prova",
+      "duration": 7,
+      "force": "prova",
+      "onscreen": "Made by humans. Amplified by machines.",
+      "still_prompt": "Inside a refined minimalist production atelier: people in premium neutral workwear beside brushed stainless steel rigs and a high-resolution LED panel showing soft generative patterns; raw concrete and stone, clean intentional design, honest craft made elegant, warm daylight. Vertical 9:16, editorial realism",
+      "motion_prompt": "Technicians work calmly, the LED panel shifts patterns, brushed steel catches light. Camera: handheld observational but refined. Sound: quiet ambience, a rising synth.",
+      "still_url": "https://v3b.fal.media/files/b/0a9e7220/749gTyeC9-FjxolBbd9kt_765a816cc6ab4399b1d320a1b51250ae.png",
+      "still_file": "stills/06-atelier-prova/v2.png"
+    },
+    {
+      "id": 7,
+      "label": "07-led-logo",
+      "duration": 6,
+      "force": "fecho",
+      "onscreen": "THE FORCE - Presence is the medium / @theforcex",
+      "logo_overlay": true,
+      "still_prompt": "A single ultra-high-resolution LED panel framed in a thin brushed stainless steel bezel, embedded flush into a slab of raw grey stone, glowing soft cool-white with clean empty negative space at the center reserved for a logo; minimalist, premium, restrained, subtle reflections on steel. Centered vertical 9:16",
+      "motion_prompt": "The LED panel glows softly and steadies, faint particles settle. Camera: locked, subtle bloom. Leave the center clear for a logo. Sound: final deep pulse resolving to silence.",
+      "still_url": "https://v3b.fal.media/files/b/0a9e7221/wYtQldhc2_Y5-VejxSyUs_3e67574b8ea248999258a3da2668636c.png",
+      "still_file": "stills/07-led-logo/v2.png"
+    }
+  ]
+}

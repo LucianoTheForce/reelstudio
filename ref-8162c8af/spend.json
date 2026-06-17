@@ -1,0 +1,21 @@
+{
+  "total_usd": 0.21,
+  "entries": [
+    {
+      "kind": "stills",
+      "model": "Seedream v4",
+      "items": 6,
+      "usd": 0.18,
+      "when": "2026-06-15",
+      "note": "6 versão(ões) (todos)"
+    },
+    {
+      "kind": "explore",
+      "model": "Seedream v4",
+      "items": 1,
+      "usd": 0.03,
+      "when": "2026-06-15",
+      "note": "nature tech (1 imagem)"
+    }
+  ]
+}

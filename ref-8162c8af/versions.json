@@ -1,0 +1,88 @@
+{
+  "01-furry-wall": {
+    "selected": 2,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/01-furry-wall/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e76e0/VrMP6KHOWk00nT1UYbisK_e9561e17b9b94e1ba57d8ad221d7afc8.png",
+        "model": "Seedream v4",
+        "prompt": "Wide shot inside a dark immersive art gallery: three people seen in silhouette stand before a huge ultra-high-resolution projection wall showing a giant glowing generative furry creature in purple and magenta; glossy reflective black floor mirrors the light, atmospheric haze, 16:9 horizontal, immersive digital art installation, large ultra-high-resolution generative projection, dark gallery, glossy reflective floor, vibrant generative visuals, real people in silhouette, documentary realism, cinematic, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      },
+      {
+        "v": 2,
+        "file": "stills/01-furry-wall/v2.png",
+        "url": "",
+        "model": "Seedream v4",
+        "prompt": "A lone person in silhouette inside a dark immersive installation, facing a massive ultra-high-resolution screen displaying breathtaking nature-tech generative art: a bioluminescent living forest of glowing digital flora, flowing water and drifting light particles in emerald, teal and warm amber, lush organic detail fused with delicate circuitry-like light veins; glossy reflective floor mirroring the glow, soft mist, cinematic depth, premium and immersive, 16:9 horizontal, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "02-coral-bloom": {
+    "selected": 1,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/02-coral-bloom/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e76db/jxWjuBgtSiHJ61PUsKeA4_7596af56502946bf9efb8a343c0a7d13.png",
+        "model": "Seedream v4",
+        "prompt": "Two people seated on the floor of a dark gallery, contemplating a tall vertical projection of a blooming coral and floral generative organism in vivid pinks and reds on an off-white wall; soft reflections on the polished floor, an exit sign glowing faintly, 16:9 horizontal, immersive digital art installation, large ultra-high-resolution generative projection, dark gallery, glossy reflective floor, vibrant generative visuals, real people in silhouette, documentary realism, cinematic, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "03-panorama-hands": {
+    "selected": 1,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/03-panorama-hands/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e76e7/cLQgHkQkVzHVvLN14ywDE_3feac1d26d87453f9aa95ddc5a6b980f.png",
+        "model": "Seedream v4",
+        "prompt": "Several people raising their hands toward a vast panoramic wraparound projection of a surreal pastel landscape at golden hour, alien plants and a soft orange sky; a woman in a patterned dress reaches out, glossy reflective floor, dark room edges, 16:9 horizontal, immersive digital art installation, large ultra-high-resolution generative projection, dark gallery, glossy reflective floor, vibrant generative visuals, real people in silhouette, documentary realism, cinematic, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "04-molecule-dance": {
+    "selected": 1,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/04-molecule-dance/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e76e4/WTzfiRbsvWw34_uu549x5_e92dcc51a92142d5a39edcef1cf7fcfb.png",
+        "model": "Seedream v4",
+        "prompt": "A young person dancing and interacting with a projected glowing molecular balloon structure of soft blue and pink spheres in a deep red immersive room; a circular spotlight on the floor under their feet, faint white line-art on the red walls, 16:9 horizontal, immersive digital art installation, large ultra-high-resolution generative projection, dark gallery, glossy reflective floor, vibrant generative visuals, real people in silhouette, documentary realism, cinematic, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "05-green-bubble-connect": {
+    "selected": 1,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/05-green-bubble-connect/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e76e5/c8g180RlPSTIzKINBw7NP_26fb59db4b2a4a07bef2bc89f4cb7a03.png",
+        "model": "Seedream v4",
+        "prompt": "A child and an adult reaching their hands toward each other across a large green generative bubble and cell projection; soft translucent green glow, wet-look reflective floor, an intimate human moment in a dark immersive room, 16:9 horizontal, immersive digital art installation, large ultra-high-resolution generative projection, dark gallery, glossy reflective floor, vibrant generative visuals, real people in silhouette, documentary realism, cinematic, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "06-detail-reflection": {
+    "selected": 1,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/06-detail-reflection/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e76e6/cvt0xDoR-7WILI8o-5Nmu_0cede566d02f4999a48a202bad892ffa.png",
+        "model": "Seedream v4",
+        "prompt": "Macro detail of a vibrant generative artwork projected on a wall, rich flowing texture and saturated color, a soft blurred silhouette of a viewer in the foreground; dark immersive gallery, glossy floor reflection, 16:9 horizontal, immersive digital art installation, large ultra-high-resolution generative projection, dark gallery, glossy reflective floor, vibrant generative visuals, real people in silhouette, documentary realism, cinematic, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  }
+}

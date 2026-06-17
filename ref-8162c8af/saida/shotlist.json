@@ -1,0 +1,71 @@
+{
+  "project": "Ref 8162c8af - reel de arte imersiva (clone, 16:9, ~17s)",
+  "shots": [
+    {
+      "id": 1,
+      "label": "01-furry-wall",
+      "duration": 4,
+      "force": "abertura",
+      "onscreen": "",
+      "still_prompt": "Wide shot inside a dark immersive art gallery: three people seen in silhouette stand before a huge ultra-high-resolution projection wall showing a giant glowing generative furry creature in purple and magenta; glossy reflective black floor mirrors the light, atmospheric haze, 16:9 horizontal",
+      "motion_prompt": "The generative creature shifts and breathes on the wall, the silhouettes stand still then one steps forward. Camera: slow push-in. Preserve people and projection. Sound: low ambient drone.",
+      "still_file": "stills/01-furry-wall/v2.png",
+      "still_url": ""
+    },
+    {
+      "id": 2,
+      "label": "02-coral-bloom",
+      "duration": 3,
+      "force": "contempla",
+      "onscreen": "",
+      "still_prompt": "Two people seated on the floor of a dark gallery, contemplating a tall vertical projection of a blooming coral and floral generative organism in vivid pinks and reds on an off-white wall; soft reflections on the polished floor, an exit sign glowing faintly, 16:9 horizontal",
+      "motion_prompt": "The coral organism blooms and pulses slowly, the seated people watch. Camera: very slow drift. Sound: soft tonal pad.",
+      "still_file": "stills/02-coral-bloom/v1.png",
+      "still_url": "https://v3b.fal.media/files/b/0a9e76db/jxWjuBgtSiHJ61PUsKeA4_7596af56502946bf9efb8a343c0a7d13.png"
+    },
+    {
+      "id": 3,
+      "label": "03-panorama-hands",
+      "duration": 3,
+      "force": "interage",
+      "onscreen": "",
+      "still_prompt": "Several people raising their hands toward a vast panoramic wraparound projection of a surreal pastel landscape at golden hour, alien plants and a soft orange sky; a woman in a patterned dress reaches out, glossy reflective floor, dark room edges, 16:9 horizontal",
+      "motion_prompt": "The pastel landscape drifts and reacts to the raised hands, soft particles. Camera: slow lateral track. Sound: warm airy chord.",
+      "still_file": "stills/03-panorama-hands/v1.png",
+      "still_url": "https://v3b.fal.media/files/b/0a9e76e7/cLQgHkQkVzHVvLN14ywDE_3feac1d26d87453f9aa95ddc5a6b980f.png"
+    },
+    {
+      "id": 4,
+      "label": "04-molecule-dance",
+      "duration": 3,
+      "force": "energia",
+      "onscreen": "",
+      "still_prompt": "A young person dancing and interacting with a projected glowing molecular balloon structure of soft blue and pink spheres in a deep red immersive room; a circular spotlight on the floor under their feet, faint white line-art on the red walls, 16:9 horizontal",
+      "motion_prompt": "The molecular structure rotates and responds to the dancer's gestures, the spotlight pulses. Camera: handheld energy, slight orbit. Sound: a beat enters.",
+      "still_file": "stills/04-molecule-dance/v1.png",
+      "still_url": "https://v3b.fal.media/files/b/0a9e76e4/WTzfiRbsvWw34_uu549x5_e92dcc51a92142d5a39edcef1cf7fcfb.png"
+    },
+    {
+      "id": 5,
+      "label": "05-green-bubble-connect",
+      "duration": 3,
+      "force": "conecta",
+      "onscreen": "",
+      "still_prompt": "A child and an adult reaching their hands toward each other across a large green generative bubble and cell projection; soft translucent green glow, wet-look reflective floor, an intimate human moment in a dark immersive room, 16:9 horizontal",
+      "motion_prompt": "The green bubbles drift and merge between their hands as they almost touch. Camera: slow push-in on the hands. Preserve the two figures. Sound: gentle swelling tone.",
+      "still_file": "stills/05-green-bubble-connect/v1.png",
+      "still_url": "https://v3b.fal.media/files/b/0a9e76e5/c8g180RlPSTIzKINBw7NP_26fb59db4b2a4a07bef2bc89f4cb7a03.png"
+    },
+    {
+      "id": 6,
+      "label": "06-detail-reflection",
+      "duration": 2.5,
+      "force": "fecho",
+      "onscreen": "",
+      "still_prompt": "Macro detail of a vibrant generative artwork projected on a wall, rich flowing texture and saturated color, a soft blurred silhouette of a viewer in the foreground; dark immersive gallery, glossy floor reflection, 16:9 horizontal",
+      "motion_prompt": "The generative texture flows and morphs, the blurred viewer shifts slightly. Camera: locked, subtle. Sound: resolve to a soft hum.",
+      "still_file": "stills/06-detail-reflection/v1.png",
+      "still_url": "https://v3b.fal.media/files/b/0a9e76e6/cvt0xDoR-7WILI8o-5Nmu_0cede566d02f4999a48a202bad892ffa.png"
+    }
+  ]
+}

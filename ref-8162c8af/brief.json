@@ -1,0 +1,10 @@
+{
+  "mode": "reference",
+  "roteiro": "Clone do reel de arte imersiva (ref 8162c8af): instalações generativas gigantes, pessoas interagindo, chão espelhado, salas escuras, 16:9, ~17s.",
+  "style": "arte imersiva real, projeções generativas high-res, sala escura, chão espelhado, cor vibrante, pessoas em silhueta, documental cinematográfico",
+  "rhythm": "dynamic",
+  "aspect": "16:9",
+  "genmode": "i2v",
+  "image_model": "seedream-v4",
+  "video_model": "seedance-720p"
+}

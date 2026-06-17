@@ -1,0 +1,12 @@
+# Trilho de análise — dependências Python
+#
+# Camada A (analyze_rhythm.py)
+scenedetect[opencv]>=0.7
+opencv-python-headless        # em servidor/headless; troque por opencv-python no desktop se preferir
+
+# Camada B (extract_style.py)
+google-genai                  # SDK novo do Gemini (from google import genai)
+
+# Junção (assemble_timeline.py)
+# NÃO instala via pip: o módulo DaVinciResolveScript vem junto com o DaVinci Resolve.
+# Requer Resolve aberto + Preferences > System > General > External scripting using = Local.

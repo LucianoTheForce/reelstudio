@@ -1,0 +1,8 @@
+{
+  "asl": 2.9,
+  "rhythm_class": "dynamic (imersivo, cortes ~3s)",
+  "n_cuts": 6,
+  "duration": 17.36,
+  "detector": "adaptive (PySceneDetect)",
+  "scenes": [4, 3, 3, 3, 3, 2.5]
+}

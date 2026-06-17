@@ -1,0 +1,69 @@
+{
+  "total_usd": 1.38,
+  "entries": [
+    {
+      "kind": "stills",
+      "model": "Flux dev",
+      "items": 7,
+      "usd": 0.18,
+      "when": "2026-06-15",
+      "note": "7 stills do reel (1 por plano)"
+    },
+    {
+      "kind": "stills",
+      "model": "Flux Pro 1.1 Ultra",
+      "items": 7,
+      "usd": 0.42,
+      "when": "2026-06-15",
+      "note": "7 still(s) (analog/McGinley)"
+    },
+    {
+      "kind": "teste",
+      "model": "Flux Pro Ultra",
+      "items": 1,
+      "usd": 0.06,
+      "when": "2026-06-15",
+      "note": "shot 1 sem teal (teste de cor)"
+    },
+    {
+      "kind": "teste",
+      "model": "Flux Pro Ultra",
+      "items": 1,
+      "usd": 0.06,
+      "when": "2026-06-15",
+      "note": "shot 1 minimalista (pedra/inox/cinza)"
+    },
+    {
+      "kind": "stills",
+      "model": "Flux Pro 1.1 Ultra",
+      "items": 7,
+      "usd": 0.42,
+      "when": "2026-06-15",
+      "note": "7 still(s) (analog/McGinley)"
+    },
+    {
+      "kind": "stills",
+      "model": "Flux schnell",
+      "items": 1,
+      "usd": 0.0,
+      "when": "2026-06-15",
+      "note": "1 versão(ões) shots 1"
+    },
+    {
+      "kind": "stills",
+      "model": "Seedream v4",
+      "items": 1,
+      "usd": 0.03,
+      "when": "2026-06-15",
+      "note": "1 versão(ões) shots 3"
+    },
+    {
+      "kind": "stills",
+      "model": "Seedream v4",
+      "items": 7,
+      "usd": 0.21,
+      "when": "2026-06-15",
+      "note": "7 versão(ões) (todos)"
+    }
+  ]
+}

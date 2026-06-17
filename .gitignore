@@ -1,0 +1,26 @@
+# ── mídia pesada / regerável (não versionar) ──
+**/stills/
+**/clipes_seedance/
+**/clips/
+**/input/
+**/explore/
+**/_frames/
+*.mp4
+*.mov
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.zip
+
+# ── pastas de teste / clones / temporário ──
+demo/
+demo-gen/
+seedance-ref/
+files/
+
+# ── caches ──
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

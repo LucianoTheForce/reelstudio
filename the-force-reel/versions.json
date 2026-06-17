@@ -1,0 +1,165 @@
+{
+  "01-mao-led-pedra": {
+    "selected": 3,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/01-mao-led-pedra/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e6a14/coISLTbMWSptPYQ7ID0Y5_f3f0d241b3164ca8bccc20a488e384c4.jpg",
+        "model": "Flux Pro Ultra",
+        "when": "2026-06-15",
+        "prompt": "Extreme macro of a human hand, fingertips resting on a seamless ultra-high-resolution LED panel framed in a thin brushed stainless steel bezel, set flush into a monolithic slab of raw grey stone; a crisp cool-white light glows beneath the fingertips with fine pixel detail, subtle reflections on the polished steel, fine skin texture. Vertical 9:16, shallow focus on the fingertips, calm dark tones, high contrast, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley"
+      },
+      {
+        "v": 2,
+        "file": "stills/01-mao-led-pedra/v2.png",
+        "url": "https://v3b.fal.media/files/b/0a9e6a5d/t3RAg-b3PniFjiUExp0XT.jpg",
+        "model": "Flux schnell",
+        "when": "2026-06-15",
+        "prompt": "Extreme macro of a human hand, fingertips resting on a seamless ultra-high-resolution LED panel framed in a thin brushed stainless steel bezel, set flush into a monolithic slab of raw grey stone; a crisp cool-white light glows beneath the fingertips with fine pixel detail, subtle reflections on the polished steel, fine skin texture. Vertical 9:16, shallow focus on the fingertips, calm dark tones, high contrast, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley"
+      },
+      {
+        "v": 3,
+        "file": "stills/01-mao-led-pedra/v3.png",
+        "url": "https://v3b.fal.media/files/b/0a9e7215/70Xw7QAlSg4uZPkuOMvX0_29766225e7cb486a9dca844dd7f92042.png",
+        "model": "Seedream v4",
+        "prompt": "Extreme macro of a human hand, fingertips resting on a seamless ultra-high-resolution LED panel framed in a thin brushed stainless steel bezel, set flush into a monolithic slab of raw grey stone; a crisp cool-white light glows beneath the fingertips with fine pixel detail, subtle reflections on the polished steel, fine skin texture. Vertical 9:16, shallow focus on the fingertips, calm dark tones, high contrast, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "02-laser-sala": {
+    "selected": 2,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/02-laser-sala/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e6a15/bCGAYaUiXfUZaCx1c5tIf_bf42be7f2aea4b8086ee692f430e86e9.jpg",
+        "model": "Flux Pro Ultra",
+        "when": "2026-06-15",
+        "prompt": "A human hand slowly withdrawing from a glowing surface as a single thin clean white laser line spreads across a large minimalist immersive room of raw grey stone and polished concrete; the first human silhouettes enter softly at the edges, soft volumetric haze, generous architectural space. Off-white and grey palette. Wide vertical 9:16, gentle depth, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley"
+      },
+      {
+        "v": 2,
+        "file": "stills/02-laser-sala/v2.png",
+        "url": "https://v3b.fal.media/files/b/0a9e7216/sG2UXzKdjcRg-TfSEHL8q_2681401ace364405abb47062c4e49630.png",
+        "model": "Seedream v4",
+        "prompt": "A human hand slowly withdrawing from a glowing surface as a single thin clean white laser line spreads across a large minimalist immersive room of raw grey stone and polished concrete; the first human silhouettes enter softly at the edges, soft volumetric haze, generous architectural space. Off-white and grey palette. Wide vertical 9:16, gentle depth, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "03-hall-led-acende": {
+    "selected": 3,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/03-hall-led-acende/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e6a16/ddqZtH7US8HzirWITS3qm_a08d52efac9c48aabcabaf57db849a2f.jpg",
+        "model": "Flux Pro Ultra",
+        "when": "2026-06-15",
+        "prompt": "A group of people standing inside a vast minimalist immersive hall; floor-to-ceiling ultra-high-resolution LED walls framed in brushed stainless steel awaken with soft white light washing across raw stone surfaces and polished concrete floor; calm collective awe, architectural grandeur, refined and designed, not a party. Off-white and grey. Vertical 9:16, immersive depth, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley"
+      },
+      {
+        "v": 2,
+        "file": "stills/03-hall-led-acende/v2.png",
+        "url": "https://v3b.fal.media/files/b/0a9e6a7a/KbnLcHNsIQ4h2XhiptQPi_b049db4b3eb4459399a30703f8570d3b.png",
+        "model": "Seedream v4",
+        "when": "2026-06-15",
+        "prompt": "A group of people standing inside a vast minimalist immersive hall; floor-to-ceiling ultra-high-resolution LED walls framed in brushed stainless steel awaken with soft white light washing across raw stone surfaces and polished concrete floor; calm collective awe, architectural grandeur, refined and designed, not a party. Off-white and grey. Vertical 9:16, immersive depth, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley"
+      },
+      {
+        "v": 3,
+        "file": "stills/03-hall-led-acende/v3.png",
+        "url": "https://v3b.fal.media/files/b/0a9e7218/CVlWp2IbbcI-xuIQHUICR_69421995055d4d5a9dd04e74865fefc1.png",
+        "model": "Seedream v4",
+        "prompt": "A group of people standing inside a vast minimalist immersive hall; floor-to-ceiling ultra-high-resolution LED walls framed in brushed stainless steel awaken with soft white light washing across raw stone surfaces and polished concrete floor; calm collective awe, architectural grandeur, refined and designed, not a party. Off-white and grey. Vertical 9:16, immersive depth, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "04-stone-room-acalma": {
+    "selected": 2,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/04-stone-room-acalma/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e6a18/SzKz6w4tF80BP0Yr9lA9V_41b2edc472d449ed881ce9651b36e2be.jpg",
+        "model": "Flux Pro Ultra",
+        "when": "2026-06-15",
+        "prompt": "A single person standing alone in a serene minimalist stone room; one thin white laser line and soft diffused light, faint mist drifting low over polished concrete and raw grey stone walls; deep calm, generous negative space around the lone figure. Off-white and warm grey palette. Quiet contemplative vertical 9:16, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley"
+      },
+      {
+        "v": 2,
+        "file": "stills/04-stone-room-acalma/v2.png",
+        "url": "https://v3b.fal.media/files/b/0a9e721a/ulRF_dfWCw5SstHICcRCJ_d4e114d2911844b0abc03d9e83c1f57d.png",
+        "model": "Seedream v4",
+        "prompt": "A single person standing alone in a serene minimalist stone room; one thin white laser line and soft diffused light, faint mist drifting low over polished concrete and raw grey stone walls; deep calm, generous negative space around the lone figure. Off-white and warm grey palette. Quiet contemplative vertical 9:16, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "05-led-conecta": {
+    "selected": 2,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/05-led-conecta/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e6a19/uSnhfTL33aaRDy094agWT_9e80245c6c8442ae82da3a2da970b5a7.jpg",
+        "model": "Flux Pro Ultra",
+        "when": "2026-06-15",
+        "prompt": "Several strangers reaching to touch the same large ultra-high-resolution LED surface framed in a brushed stainless steel bezel; thin white light lines arc between their hands, visually connecting them; minimalist dark-grey stone space, reflective polished concrete floor mirroring the glow. Vertical 9:16, symmetrical depth, chic and immersive, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley"
+      },
+      {
+        "v": 2,
+        "file": "stills/05-led-conecta/v2.png",
+        "url": "https://v3b.fal.media/files/b/0a9e721d/7t_5Pnu3zUnaBnDUYC_Ku_c3469fa83cff4653bd3a6b90bd828388.png",
+        "model": "Seedream v4",
+        "prompt": "Several strangers reaching to touch the same large ultra-high-resolution LED surface framed in a brushed stainless steel bezel; thin white light lines arc between their hands, visually connecting them; minimalist dark-grey stone space, reflective polished concrete floor mirroring the glow. Vertical 9:16, symmetrical depth, chic and immersive, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "06-atelier-prova": {
+    "selected": 2,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/06-atelier-prova/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e6a1a/mXar_selPXugLHqb-yQrW_280a9eb4551a47d39c04f87b815b65c5.jpg",
+        "model": "Flux Pro Ultra",
+        "when": "2026-06-15",
+        "prompt": "Inside a refined minimalist production atelier: people in premium neutral workwear beside brushed stainless steel rigs and a high-resolution LED panel showing soft generative patterns; raw concrete and stone, clean intentional design, honest craft made elegant, warm daylight. Vertical 9:16, editorial realism, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley"
+      },
+      {
+        "v": 2,
+        "file": "stills/06-atelier-prova/v2.png",
+        "url": "https://v3b.fal.media/files/b/0a9e7220/749gTyeC9-FjxolBbd9kt_765a816cc6ab4399b1d320a1b51250ae.png",
+        "model": "Seedream v4",
+        "prompt": "Inside a refined minimalist production atelier: people in premium neutral workwear beside brushed stainless steel rigs and a high-resolution LED panel showing soft generative patterns; raw concrete and stone, clean intentional design, honest craft made elegant, warm daylight. Vertical 9:16, editorial realism, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  },
+  "07-led-logo": {
+    "selected": 2,
+    "versions": [
+      {
+        "v": 1,
+        "file": "stills/07-led-logo/v1.png",
+        "url": "https://v3b.fal.media/files/b/0a9e6a1b/YSnzM-daT3g1g2NM74WL9_7a1c4862127649478ad218eb558e3ef9.jpg",
+        "model": "Flux Pro Ultra",
+        "when": "2026-06-15",
+        "prompt": "A single ultra-high-resolution LED panel framed in a thin brushed stainless steel bezel, embedded flush into a slab of raw grey stone, glowing soft cool-white with clean empty negative space at the center reserved for a logo; minimalist, premium, restrained, subtle reflections on steel. Centered vertical 9:16, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley"
+      },
+      {
+        "v": 2,
+        "file": "stills/07-led-logo/v2.png",
+        "url": "https://v3b.fal.media/files/b/0a9e7221/wYtQldhc2_Y5-VejxSyUs_3e67574b8ea248999258a3da2668636c.png",
+        "model": "Seedream v4",
+        "prompt": "A single ultra-high-resolution LED panel framed in a thin brushed stainless steel bezel, embedded flush into a slab of raw grey stone, glowing soft cool-white with clean empty negative space at the center reserved for a logo; minimalist, premium, restrained, subtle reflections on steel. Centered vertical 9:16, minimalist premium design, raw stone, brushed stainless steel, polished concrete, off-white and grey palette, quiet luxury, 2027 design trends, invisible high technology, refined and restrained, nothing tacky, analog, by Ryan McGinley",
+        "when": "2026-06-15"
+      }
+    ]
+  }
+}
